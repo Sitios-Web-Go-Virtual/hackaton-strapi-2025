@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_carousel_items",
+  "info": {
+    "displayName": "Carousel Item"
+  },
+  "options": {},
+  "attributes": {
+    "Title": {
+      "type": "string"
+    },
+    "Subtitle": {
+      "type": "text"
+    },
+    "Image": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "Link_text": {
+      "type": "string"
+    },
+    "Link_url": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
